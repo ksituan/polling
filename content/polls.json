@@ -268982,5 +268982,35 @@
                 "score": 1.7
             }
         ]
+    },
+    {
+        "n": 600,
+        "company": "Leger",
+        "date": "November 27-30, 2026",
+        "field": "2026-11-30",
+        "method": "Online",
+        "jurisdiction": "MB",
+        "poll": [
+            {
+                "party": "PCPM",
+                "score": 33.3
+            },
+            {
+                "party": "NDP",
+                "score": 55.1
+            },
+            {
+                "party": "MLP",
+                "score": 7.7
+            },
+            {
+                "party": "Others",
+                "score": 2.6
+            },
+            {
+                "party": "GPM",
+                "score": 1.3
+            }
+        ]
     }
 ]
