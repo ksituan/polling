@@ -269469,5 +269469,35 @@
                 "score": 2
             }
         ]
+    },
+    {
+        "n": 619,
+        "company": "Abacus",
+        "date": "Nov 27-Dec 1, 2026",
+        "field": "2026-12-01",
+        "method": "Online",
+        "jurisdiction": "ON",
+        "poll": [
+            {
+                "party": "PCPO",
+                "score": 48
+            },
+            {
+                "party": "OLP",
+                "score": 22
+            },
+            {
+                "party": "NDP",
+                "score": 22
+            },
+            {
+                "party": "Others",
+                "score": 4
+            },
+            {
+                "party": "GPO",
+                "score": 5
+            }
+        ]
     }
 ]
