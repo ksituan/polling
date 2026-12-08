@@ -269650,5 +269650,239 @@
                 "score": 1.1
             }
         ]
+    },
+    {
+        "n": 2501,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 44.8
+            },
+            {
+                "party": "CPC",
+                "score": 26.5
+            },
+            {
+                "party": "NDP",
+                "score": 16.6
+            },
+            {
+                "party": "BQ",
+                "score": 4.8
+            },
+            {
+                "party": "GPC",
+                "score": 4
+            },
+            {
+                "party": "PPC",
+                "score": 2.1
+            }
+        ]
+    },
+    {
+        "n": 322,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada_BC",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 45.4
+            },
+            {
+                "party": "CPC",
+                "score": 27.3
+            },
+            {
+                "party": "NDP",
+                "score": 18
+            },
+            {
+                "party": "GPC",
+                "score": 8.7
+            },
+            {
+                "party": "PPC",
+                "score": 0.5
+            }
+        ]
+    },
+    {
+        "n": 257,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada_AB",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 34.2
+            },
+            {
+                "party": "CPC",
+                "score": 42.8
+            },
+            {
+                "party": "NDP",
+                "score": 14.5
+            },
+            {
+                "party": "PPC",
+                "score": 2.4
+            },
+            {
+                "party": "GPC",
+                "score": 4.1
+            },
+            {
+                "party": "Others",
+                "score": 2
+            }
+        ]
+    },
+    {
+        "n": 126,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada_SKMB",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 36.9
+            },
+            {
+                "party": "CPC",
+                "score": 33.1
+            },
+            {
+                "party": "NDP",
+                "score": 26.8
+            },
+            {
+                "party": "PPC",
+                "score": 1.3
+            },
+            {
+                "party": "Others",
+                "score": 2
+            }
+        ]
+    },
+    {
+        "n": 819,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada_ON",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 46.5
+            },
+            {
+                "party": "CPC",
+                "score": 26
+            },
+            {
+                "party": "NDP",
+                "score": 19.5
+            },
+            {
+                "party": "GPC",
+                "score": 3.9
+            },
+            {
+                "party": "PPC",
+                "score": 3.3
+            },
+            {
+                "party": "Others",
+                "score": 0.7
+            }
+        ]
+    },
+    {
+        "n": 489,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada_QC",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 46.2
+            },
+            {
+                "party": "CPC",
+                "score": 17.7
+            },
+            {
+                "party": "NDP",
+                "score": 9.1
+            },
+            {
+                "party": "BQ",
+                "score": 21
+            },
+            {
+                "party": "GPC",
+                "score": 2.4
+            },
+            {
+                "party": "PPC",
+                "score": 1.5
+            },
+            {
+                "party": "Others",
+                "score": 2.1
+            }
+        ]
+    },
+    {
+        "n": 140,
+        "company": "EKOS",
+        "date": "Nov 13-Dec 2, 2026",
+        "field": "2026-12-02",
+        "method": "Online",
+        "jurisdiction": "Canada_ATL",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 55.3
+            },
+            {
+                "party": "CPC",
+                "score": 23
+            },
+            {
+                "party": "NDP",
+                "score": 16.7
+            },
+            {
+                "party": "GPC",
+                "score": 2.3
+            },
+            {
+                "party": "Others",
+                "score": 1.5
+            },
+            {
+                "party": "PPC",
+                "score": 1.1
+            }
+        ]
     }
 ]
