@@ -269232,11 +269232,11 @@
         ]
     },
     {
-        "n": 935,
+        "n": 933,
         "moe": 3.1,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada",
         "poll": [
@@ -269246,11 +269246,11 @@
             },
             {
                 "party": "CPC",
-                "score": 34
+                "score": 33
             },
             {
                 "party": "NDP",
-                "score": 13
+                "score": 14
             },
             {
                 "party": "BQ",
@@ -269273,14 +269273,14 @@
     {
         "n": 130,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada_BC",
         "poll": [
             {
                 "party": "LPC",
-                "score": 36
+                "score": 37
             },
             {
                 "party": "CPC",
@@ -269296,7 +269296,7 @@
             },
             {
                 "party": "PPC",
-                "score": 3
+                "score": 2
             },
             {
                 "party": "Others",
@@ -269307,42 +269307,42 @@
     {
         "n": 105,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada_AB",
         "poll": [
             {
                 "party": "LPC",
-                "score": 35
+                "score": 37
             },
             {
                 "party": "CPC",
-                "score": 52
+                "score": 49
             },
             {
                 "party": "NDP",
-                "score": 7
+                "score": 9
             },
             {
                 "party": "PPC",
-                "score": 2
+                "score": 1
             },
             {
                 "party": "GPC",
-                "score": 2
+                "score": 3
             },
             {
                 "party": "Others",
-                "score": 2
+                "score": 1
             }
         ]
     },
     {
         "n": 60,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada_SKMB",
         "poll": [
@@ -269352,15 +269352,15 @@
             },
             {
                 "party": "CPC",
-                "score": 44
+                "score": 45
             },
             {
                 "party": "NDP",
-                "score": 17
+                "score": 18
             },
             {
                 "party": "Others",
-                "score": 1
+                "score": 2
             },
             {
                 "party": "GPC",
@@ -269368,15 +269368,15 @@
             },
             {
                 "party": "PPC",
-                "score": 3
+                "score": 2
             }
         ]
     },
     {
-        "n": 362,
+        "n": 360,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada_ON",
         "poll": [
@@ -269386,7 +269386,7 @@
             },
             {
                 "party": "CPC",
-                "score": 35
+                "score": 34
             },
             {
                 "party": "NDP",
@@ -269409,8 +269409,8 @@
     {
         "n": 216,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada_QC",
         "poll": [
@@ -269420,22 +269420,22 @@
             },
             {
                 "party": "CPC",
-                "score": 21
+                "score": 20
             },
             {
                 "party": "NDP",
-                "score": 8
+                "score": 10
             },
             {
                 "party": "BQ",
-                "score": 25
+                "score": 24
             },
             {
                 "party": "GPC",
                 "score": 1
             },
             {
-                "party": "PPC",
+                "party": "Others",
                 "score": 1
             }
         ]
@@ -269443,8 +269443,8 @@
     {
         "n": 62,
         "company": "Liaison",
-        "date": "Nov 22-Dec 5, 2026",
-        "field": "2026-12-05",
+        "date": "Nov 29-Dec 12, 2026",
+        "field": "2026-12-12",
         "method": "IVR",
         "jurisdiction": "Canada_ATL",
         "poll": [
@@ -269454,18 +269454,22 @@
             },
             {
                 "party": "CPC",
-                "score": 29
+                "score": 30
             },
             {
                 "party": "NDP",
-                "score": 16
+                "score": 14
             },
             {
                 "party": "GPC",
-                "score": 3
+                "score": 2
             },
             {
                 "party": "Others",
+                "score": 1
+            },
+            {
+                "party": "GPC",
                 "score": 2
             }
         ]
