@@ -270310,5 +270310,37 @@
                 "score": 2
             }
         ]
+    },
+    {
+        "n": 1046,
+        "moe": 2.9,
+        "company": "Pallas",
+        "date": "December 12, 2026",
+        "field": "2026-12-12",
+        "method": "IVR",
+        "jurisdiction": "ON",
+        "poll": [
+            {
+                "party": "PCPO",
+                "score": 41.5
+            },
+            {
+                "party": "OLP",
+                "score": 25.8
+            },
+            {
+                "party": "NDP",
+                "score": 25.2
+            },
+            {
+                "party": "Others",
+                "score": 2.3
+
+            },
+            {
+                "party": "GPO",
+                "score": 5.1
+            }
+        ]
     }
 ]
