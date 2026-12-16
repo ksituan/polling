@@ -270242,5 +270242,73 @@
                 "score": 0.7
             }
         ]
+    },
+    {
+        "n": 907,
+        "company": "Leger",
+        "date": "December 11-14, 2026",
+        "field": "2026-12-14",
+        "method": "Online",
+        "jurisdiction": "QC",
+        "poll": [
+            {
+                "party": "CAQ",
+                "score": 4
+            },
+            {
+                "party": "PLQ",
+                "score": 32
+            },
+            {
+                "party": "PQ",
+                "score": 32
+            },
+            {
+                "party": "QS",
+                "score": 11
+            },
+            {
+                "party": "PCQ",
+                "score": 21
+            },
+            {
+                "party": "Others",
+                "score": 1
+            }
+        ]
+    },
+    {
+        "n": 903,
+        "company": "Leger",
+        "date": "December 11-14, 2026",
+        "field": "2026-12-14",
+        "method": "Online",
+        "jurisdiction": "Canada_QC",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 43
+            },
+            {
+                "party": "CPC",
+                "score": 20
+            },
+            {
+                "party": "NDP",
+                "score": 6
+            },
+            {
+                "party": "BQ",
+                "score": 29
+            },
+            {
+                "party": "Others",
+                "score": 1
+            },
+            {
+                "party": "GPC",
+                "score": 2
+            }
+        ]
     }
 ]
