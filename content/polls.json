@@ -270560,5 +270560,31 @@
                 "score": 1
             }
         ]
+    },
+     {
+        "n": 1010,
+        "company": "Abacus",
+        "date": "Nov 26-Dec 7, 2026",
+        "field": "2026-12-07",
+        "method": "Online",
+        "jurisdiction": "MB",
+        "poll": [
+            {
+                "party": "PCPM",
+                "score": 30
+            },
+            {
+                "party": "NDP",
+                "score": 58
+            },
+            {
+                "party": "MLP",
+                "score": 6
+            },
+            {
+                "party": "Others",
+                "score": 6
+            }
+        ]
     }
 ]
