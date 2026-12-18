@@ -270586,5 +270586,35 @@
                 "score": 6
             }
         ]
+    },
+    {
+        "n": 601,
+        "company": "Abacus",
+        "date": "December 10-15, 2026",
+        "field": "2026-12-15",
+        "method": "Online",
+        "jurisdiction": "NS",
+        "poll": [
+            {
+                "party": "PCNS",
+                "score": 39
+            },
+            {
+                "party": "NSL",
+                "score": 20
+            },
+            {
+                "party": "NDP",
+                "score": 34
+            },
+            {
+                "party": "GPNS",
+                "score": 2
+            },
+            {
+                "party": "Others",
+                "score": 4
+            }
+        ]
     }
 ]
