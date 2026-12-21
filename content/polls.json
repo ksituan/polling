@@ -271124,5 +271124,156 @@
                 "score": 1.6
             }
         ]
+    },
+    {
+        "n": 1000,
+        "moe": 3.1,
+        "company": "Nanos",
+        "date": "December 18, 2026",
+        "field": "2026-12-18",
+        "method": "Telephone/Online",
+        "jurisdiction": "Canada",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 42.1
+            },
+            {
+                "party": "CPC",
+                "score": 31.3
+            },
+            {
+                "party": "NDP",
+                "score": 13.2
+            },
+            {
+                "party": "BQ",
+                "score": 7.3
+            },
+            {
+                "party": "GPC",
+                "score": 2.7
+            },
+            {
+                "party": "PPC",
+                "score": 3.3
+            }
+        ]
+    },
+    {
+        "company": "Nanos",
+        "date": "December 18, 2026",
+        "field": "2026-12-18",
+        "method": "Telephone/Online",
+        "jurisdiction": "Canada_BC",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 45.7
+            },
+            {
+                "party": "CPC",
+                "score": 29.2
+            },
+            {
+                "party": "NDP",
+                "score": 16.9
+            },
+            {
+                "party": "GPC",
+                "score": 5.3
+            },
+            {
+                "party": "PPC",
+                "score": 2.9
+            }
+        ]
+    },
+    {
+        "company": "Nanos",
+        "date": "December 18, 2026",
+        "field": "2026-12-18",
+        "method": "Telephone/Online",
+        "jurisdiction": "Canada_ON",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 42.5
+            },
+            {
+                "party": "CPC",
+                "score": 34.1
+            },
+            {
+                "party": "NDP",
+                "score": 11.8
+            },
+            {
+                "party": "GPC",
+                "score": 5.1
+            },
+            {
+                "party": "PPC",
+                "score": 6.4
+            }
+        ]
+    },
+    {
+        "company": "Nanos",
+        "date": "December 18, 2026",
+        "field": "2026-12-18",
+        "method": "Telephone/Online",
+        "jurisdiction": "Canada_QC",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 43.2
+            },
+            {
+                "party": "CPC",
+                "score": 13.9
+            },
+            {
+                "party": "NDP",
+                "score": 10.6
+            },
+            {
+                "party": "BQ",
+                "score": 30.1
+            },
+            {
+                "party": "PPC",
+                "score": 1.5
+            },
+            {
+                "party": "GPC",
+                "score": 0.8
+            }
+        ]
+    },
+    {
+        "company": "Nanos",
+        "date": "December 18, 2026",
+        "field": "2026-12-18",
+        "method": "Telephone/Online",
+        "jurisdiction": "Canada_ATL",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 61.2
+            },
+            {
+                "party": "CPC",
+                "score": 27.9
+            },
+            {
+                "party": "NDP",
+                "score": 10.3
+            },
+            {
+                "party": "GPC",
+                "score": 0.9
+            }
+        ]
     }
 ]
