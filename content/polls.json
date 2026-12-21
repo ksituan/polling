@@ -271085,5 +271085,44 @@
                 "score": 1
             }
         ]
+    },
+    {
+        "n": 1036,
+        "moe": 3.0,
+        "company": "Mainstreet",
+        "date": "December 9-11, 2026",
+        "field": "2026-12-11",
+        "method": "IVR",
+        "jurisdiction": "Canada",
+        "poll": [
+            {
+                "party": "LPC",
+                "score": 45.2
+            },
+            {
+                "party": "CPC",
+                "score": 32.3
+            },
+            {
+                "party": "NDP",
+                "score": 11.4
+            },
+            {
+                "party": "BQ",
+                "score": 4.9
+            },
+            {
+                "party": "GPC",
+                "score": 2.8
+            },
+            {
+                "party": "PPC",
+                "score": 1.9
+            },
+            {
+                "party": "Others",
+                "score": 1.6
+            }
+        ]
     }
 ]
