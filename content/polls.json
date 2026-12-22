@@ -271275,5 +271275,36 @@
                 "score": 0.9
             }
         ]
+    },
+    {
+        "n": 953,
+        "moe": 3.1,
+        "company": "Liaison",
+        "date": "December 11-13, 2026",
+        "field": "2026-12-13",
+        "method": "IVR",
+        "jurisdiction": "ON",
+        "poll": [
+            {
+                "party": "PCPO",
+                "score": 42
+            },
+            {
+                "party": "OLP",
+                "score": 26
+            },
+            {
+                "party": "NDP",
+                "score": 26
+            },
+            {
+                "party": "GPO",
+                "score": 5
+            },
+            {
+                "party": "Others",
+                "score": 1
+            }
+        ]
     }
 ]
